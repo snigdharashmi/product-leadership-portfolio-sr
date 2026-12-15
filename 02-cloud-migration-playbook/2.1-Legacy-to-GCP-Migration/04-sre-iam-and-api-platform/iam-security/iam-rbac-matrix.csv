@@ -1,0 +1,4 @@
+identity,resource,role,purpose
+report-reader,project,roles/bigquery.jobUser,Run queries
+report-reader,migration,roles/bigquery.dataViewer,Read reporting data
+sync-worker,gg-password,roles/secretmanager.secretAccessor,Retrieve replication secret

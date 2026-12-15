@@ -1,0 +1,7 @@
+flowchart TD
+  A[Capture watermark] --> B[Load snapshot]
+  B --> C[Apply changes]
+  C --> D{Totals match?}
+  D -->|Yes| E[Refresh mart]
+  D -->|No| F[Hold publication and investigate]
+  E --> G[Business signoff]

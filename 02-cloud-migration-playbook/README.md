@@ -1,13 +1,10 @@
-# Cloud Migration Playbook
+# Cloud migration playbook
 
-Enterprise-scale migration governance and delivery artefacts.
+Two synthetic migration cases illustrate discovery, delivery and operational acceptance. All figures are assumptions for rehearsal.
 
-## Projects
+|Project|Start here|Release decision|
+|---|---|---|
+|Legacy to Google Cloud|[Run the evidence search](2.1-Legacy-to-GCP-Migration/Readme.md)|Reconcile orders and test recovery|
+|AEM 6.5 to Cloud Service|[Compare content inventories](2.2-AEM-6.5-to-AEMCaaS%20Migration/Readme.md)|Verify translation and edge delivery|
 
-| Project | Focus | Key Artefacts |
-|---------|-------|---------------|
-| [2.1-Legacy-to-GCP-Migration](./2.1-Legacy-to-GCP-Migration) | Legacy → GCP | Current-state, RAID, HLE, dependency maps, architecture flows |
-| [2.2-AEM-6.5-to-AEMCaaS](./2.2-AEM-6.5-to-AEMCaaS) | AEM 6.5 → AEMaaCS + integrations | BPA assessment, code/repo modernization, content migration, Smartling & Akamai cutover |
-
-## Practical Steps (both projects)
-Current-state assessment → Risk & dependency mapping → Governance & RAID/HLE → Execution waves → Cutover & operating model
+The examples include local demonstrations and configuration templates. Review environment-specific settings before use. The AEM directory retains its original GitHub spelling.

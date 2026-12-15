@@ -1,0 +1,6 @@
+system,scenario,expected,owner
+Smartling,Submit one en to de job,Job ID recorded,Localization
+Smartling,Replay completed callback,Single translated version,Localization
+Akamai,Publish revised page and purge,New version visible at edge,CDN lead
+Akamai,Request private page anonymously,No private response cached,QA
+AEM,Open translated asset link,Correct locale and HTTP 200,QA

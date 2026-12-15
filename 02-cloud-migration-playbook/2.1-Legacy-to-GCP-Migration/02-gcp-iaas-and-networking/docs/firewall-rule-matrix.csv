@@ -1,0 +1,3 @@
+rule,source,target,protocol,port,action
+iap-admin,35.235.240.0/20,admin-vm,tcp,22,allow
+default,all,untagged,all,all,implicit deny ingress

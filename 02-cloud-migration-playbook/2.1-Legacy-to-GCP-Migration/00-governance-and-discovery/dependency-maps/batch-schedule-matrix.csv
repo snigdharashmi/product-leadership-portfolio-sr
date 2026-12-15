@@ -1,0 +1,5 @@
+job,start_IST,deadline_IST,requires,owner,retry
+snapshot,04:30,05:00,source watermark,DBA,repeat at same watermark
+reconcile,05:00,05:30,snapshot,Data lead,stop on discrepancy
+publish,05:30,06:00,reconcile,BI lead,replace partition
+signoff,06:00,06:30,publish,Operations,retain prior report with stale label

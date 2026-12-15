@@ -1,0 +1,8 @@
+<ProxyEndpoint name="default">
+  <PreFlow name="PreFlow"><Request>
+    <Step><Name>verify-token</Name></Step>
+    <Step><Name>oauth-spike-arrest</Name></Step>
+  </Request><Response/></PreFlow>
+  <HTTPProxyConnection><BasePath>/migration/v1</BasePath></HTTPProxyConnection>
+  <RouteRule name="default"><TargetEndpoint>default</TargetEndpoint></RouteRule>
+</ProxyEndpoint>

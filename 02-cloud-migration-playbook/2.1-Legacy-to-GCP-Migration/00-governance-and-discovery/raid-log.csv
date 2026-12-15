@@ -1,0 +1,5 @@
+id,type,item,owner,due,action,status
+R1,Risk,Redo expires before replay,DBA,Before load,Measure retention against load duration,Open
+A1,Assumption,Read replica supports report,BI lead,Design,Replay peak queries,Unverified
+I1,Issue,Missing batch runtime history,Operations,Discovery,Collect 14 days of logs,Open
+D1,Dependency,Private route approval,Network lead,Before rehearsal,Verify connectivity from runner,Pending

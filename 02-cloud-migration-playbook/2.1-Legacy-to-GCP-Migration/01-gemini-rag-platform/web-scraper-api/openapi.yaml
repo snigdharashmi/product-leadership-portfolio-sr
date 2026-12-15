@@ -1,0 +1,20 @@
+openapi: 3.0.3
+info: {title: Approved pages, version: '1.0'}
+paths:
+  /extract:
+    get:
+      parameters:
+        - {name: url, in: query, required: true, schema: {type: string}}
+      responses:
+        '200':
+          description: Extracted page
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  url: {type: string}
+                  text: {type: string}
+        '403': {description: Unapproved URL}
+        '422': {description: Missing URL}
+        '502': {description: Page unavailable}

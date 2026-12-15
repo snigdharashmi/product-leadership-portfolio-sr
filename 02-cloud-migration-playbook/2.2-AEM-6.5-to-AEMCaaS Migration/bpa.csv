@@ -1,0 +1,4 @@
+finding,impact,owner,action,exit_evidence
+Custom run mode,Configuration drift,AEM lead,Map to supported environments,Pipeline test
+Local file writes,Lost state,Developer,Externalize durable files,Restart test
+Legacy index,Slow search,Search lead,Review custom index,Query timings

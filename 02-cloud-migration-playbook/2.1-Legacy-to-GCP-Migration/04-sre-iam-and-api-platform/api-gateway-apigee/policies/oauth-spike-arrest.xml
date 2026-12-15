@@ -1,0 +1,4 @@
+<SpikeArrest name="oauth-spike-arrest">
+  <Identifier ref="client_id"/>
+  <Rate>30ps</Rate>
+</SpikeArrest>
